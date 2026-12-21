@@ -4,9 +4,7 @@ class Solution(object):
         :type nums: List[int]
         :rtype: int
         """
-        #Avinandan 
-        #used previous smallest and greater and next smallest and greater
-        
+        #Avinandan169
         n=len(nums)
 
         def getsumarray(is_max):
@@ -22,5 +20,4 @@ class Solution(object):
             return total
         
         return getsumarray(True)-getsumarray(False)
-
         
